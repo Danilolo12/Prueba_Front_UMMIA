@@ -205,3 +205,4 @@ El caching debe implementarse en multiples capas:
 - Los event handlers se estabilizan con `useCallback()`.
 - El hook `useOA` usa `useRef` para race condition prevention (no causa re-renders).
 - La deduplicacion con `Map` es O(n), optima para procesamiento en el cliente.
+- Link del repositorio: <https://github.com/Danilolo12/Prueba_Front_UMMIA>
